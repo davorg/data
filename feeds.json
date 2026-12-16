@@ -1,6 +1,7 @@
 {
   "output_format": "json",
   "max_entries": 10,
+  "max_entries_per_feed": 3,
   "feeds": [
     {
       "feed": "https://perlhacks.com/feed.xml",
